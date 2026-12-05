@@ -1,7 +1,7 @@
 {
   "name": "Fabryka Plakatu",
   "short_name": "Fabryka Plakatu",
-  "start_url": ".",
+  "start_url": "poster-maker-android-zaszyfrowany.html",
   "scope": ".",
   "display": "standalone",
   "background_color": "#f3f4f1",
