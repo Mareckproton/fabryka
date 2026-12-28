@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest-fabryka.json">
+<link rel="icon" href="icon-fabryka-192.png">
+<link rel="apple-touch-icon" href="icon-fabryka-192.png">
+<meta name="theme-color" content="#0f6e5a">
+<title>Fabryka</title>
+<style>
+  :root{--bg:#0b0f0e;--panel:#11201c;--line:#1d332c;--ink:#eef6f3;--mute:#8aa39b;--acc:#0f6e5a;--acc-ink:#eafff8}
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0}
+  body{
+    background:
+      radial-gradient(1100px 760px at 10% -8%, rgba(15,157,127,.22) 0%, transparent 60%),
+      radial-gradient(1100px 760px at 108% 112%, rgba(15,157,127,.18) 0%, transparent 55%),
+      var(--bg);
+    color:var(--ink);
+    font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;
+    padding:24px;min-height:100%;
+  }
+  .logo{width:76px;height:76px;filter:drop-shadow(0 0 18px rgba(15,157,127,.55))}
+  h1{font-weight:300;letter-spacing:.04em;margin:0;font-size:30px;display:flex;align-items:baseline;gap:8px}
+  h1 b{color:#e5484d;font-weight:400}
+  .sub{margin:6px 0 0;color:var(--mute);font-size:13px;text-align:center}
+  .tiles{display:flex;flex-direction:column;gap:14px;width:100%;max-width:360px}
+  a.tile{
+    display:block;text-decoration:none;color:var(--ink);
+    background:var(--panel);border:1px solid var(--line);border-radius:14px;
+    padding:18px 20px;transition:border-color .15s,background .15s,transform .1s;
+  }
+  a.tile:active{background:var(--acc);color:var(--acc-ink);border-color:var(--acc);transform:scale(.98)}
+  a.tile b{display:block;font-size:17px;font-weight:600;margin-bottom:2px}
+  a.tile span{display:block;font-size:12px;color:var(--mute)}
+  a.tile:active span{color:var(--acc-ink);opacity:.85}
+</style>
+</head>
+<body>
+  <img class="logo" src="icon-fabryka-192.png" alt="">
+  <div>
+    <h1><b>/</b> Fabryka</h1>
+    <p class="sub">Wybierz, co chcesz otworzyć</p>
+  </div>
+  <div class="tiles">
+    <a class="tile" href="banner-maker-android-zaszyfrowany.html">
+      <b>Fabryka Banneru</b><span>Przeformatowania graficzne</span>
+    </a>
+    <a class="tile" href="poster-maker-android-zaszyfrowany.html">
+      <b>Fabryka Plakatu</b><span>Plakaty do druku</span>
+    </a>
+    <a class="tile" href="animator-maker-android-zaszyfrowany.html">
+      <b>Fabryka Animacji</b><span>Animacje HTML</span>
+    </a>
+  </div>
+</body>
+</html>
